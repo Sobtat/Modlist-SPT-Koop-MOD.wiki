@@ -1,4 +1,4 @@
-Alle wichtigen Links für Modlist-SPT-Coop-MOD
+Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * Sain: https://hub.sp-tarkov.com/files/file/1062-sain-solarint-s-ai-modifications-full-ai-combat-system-replacement/
 
