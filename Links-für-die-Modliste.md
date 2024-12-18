@@ -16,7 +16,7 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * Eft api: https://hub.sp-tarkov.com/files/file/1215-eft-api/
 
-* Faupi munitions expert: https://hub.sp-tarkov.com/files/file/554-faupi-munitions-expert/?highlight=Muni
+* Faupi munitions expert: https://hub.sp-tarkov.com/files/file/1324-munitions-expert-reboot/
 
 * Wtt little drummer boy: https://hub.sp-tarkov.com/files/file/1818-wtt-little-drummer-boy/?highlight=wtt
 
