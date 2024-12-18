@@ -26,19 +26,19 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * Epic s all in one: https://hub.sp-tarkov.com/files/file/1764-epic-s-all-in-one/#tab_16a95f2399445ad78e39524757e8d09d53dffc48
 
-*pity-loot: https://hub.sp-tarkov.com/files/file/1755-pity-loot/?highlight=pity
+* pity-loot: https://hub.sp-tarkov.com/files/file/1755-pity-loot/?highlight=pity
 
-*healing autocancel: https://hub.sp-tarkov.com/files/file/1779-healing-autocancel/
+* healing autocancel: https://hub.sp-tarkov.com/files/file/1779-healing-autocancel/
 
-LIT: *https://hub.sp-tarkov.com/files/file/1453-that-s-lit-logical-ai-vision/
+* LIT: *https://hub.sp-tarkov.com/files/file/1453-that-s-lit-logical-ai-vision/
 
-Dynamic maps: https://hub.sp-tarkov.com/files/file/1981-dynamic-maps/?highlight=Dynami
+* Dynamic maps: https://hub.sp-tarkov.com/files/file/1981-dynamic-maps/?highlight=Dynami
 
-Adrenaline effect: https://hub.sp-tarkov.com/files/file/2526-adrenaline-effect/?highlight=Adrenali
+* Adrenaline effect: https://hub.sp-tarkov.com/files/file/2526-adrenaline-effect/?highlight=Adrenali
 
-Continuous healing: https://hub.sp-tarkov.com/files/file/2546-continuous-healing/?highlight=conti
+* Continuous healing: https://hub.sp-tarkov.com/files/file/2546-continuous-healing/?highlight=conti
 
-the blacklist: https://hub.sp-tarkov.com/files/file/1012-the-blacklist-flea-market-enhancements/
+* the blacklist: https://hub.sp-tarkov.com/files/file/1012-the-blacklist-flea-market-enhancements/
 
 Die Modliste kann sich noch ändern sollte es zu Problemen kommen 
 
