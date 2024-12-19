@@ -40,6 +40,10 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * the blacklist: https://hub.sp-tarkov.com/files/file/1012-the-blacklist-flea-market-enhancements/
 
+* bubba s full auto stm 9: https://hub.sp-tarkov.com/files/file/2089-bubba-s-full-auto-stm-9/
+
+* dragon s breath 12k round: https://hub.sp-tarkov.com/files/file/2503-dragon-s-breath-12k-round/
+
 Die Modliste kann sich noch ändern sollte es zu Problemen kommen 
 
 
