@@ -46,6 +46,12 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * ultra lite spawn mod: https://hub.sp-tarkov.com/files/file/1059-moar-ultra-lite-spawn-mod/#comments
 
+* make shotguns great again: https://hub.sp-tarkov.com/files/file/2008-make-shotguns-great-again/
+
+* Reflex Sights Rework: https://hub.sp-tarkov.com/files/file/1753-reflex-sights-rework-updated/
+
+* Better Thermals: https://hub.sp-tarkov.com/files/file/1644-better-thermals/#comments
+
 Die Modliste kann sich noch ändern sollte es zu Problemen kommen 
 
 
