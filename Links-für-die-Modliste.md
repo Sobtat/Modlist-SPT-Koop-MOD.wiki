@@ -52,6 +52,20 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * Better Thermals: https://hub.sp-tarkov.com/files/file/1644-better-thermals/#comments
 
+* Virtual's Custom Quest Loader: https://hub.sp-tarkov.com/files/file/885-virtual-s-custom-quest-loader/
+
+* Artem: https://hub.sp-tarkov.com/files/file/1410-artem/
+
+* Kaeno-TraderScrolling: https://hub.sp-tarkov.com/files/file/1508-kaeno-traderscrolling/
+
+* UI Fixes: https://hub.sp-tarkov.com/files/file/1860-ui-fixes/
+
+* Bosses Have Lega Medals: https://hub.sp-tarkov.com/files/file/2109-bosses-have-lega-medals/
+
+Optional:
+
+* Boss Notifier https://hub.sp-tarkov.com/files/file/1737-boss-notifier/
+
 Die Modliste kann sich noch ändern sollte es zu Problemen kommen 
 
 
