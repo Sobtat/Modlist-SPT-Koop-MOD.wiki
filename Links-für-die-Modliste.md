@@ -62,6 +62,12 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * Bosses Have Lega Medals: https://hub.sp-tarkov.com/files/file/2109-bosses-have-lega-medals/
 
+* De-Clutterer - Updated by CJ: https://hub.sp-tarkov.com/files/file/1785-de-clutterer-updated-by-cj/
+
+* ShAK-12 Kit - 3.10 PORT: https://hub.sp-tarkov.com/files/file/2584-shak-12-kit-3-10-port/
+
+* WTT - Pack 'n' Strap: https://hub.sp-tarkov.com/files/file/1790-wtt-pack-n-strap/
+
 Optional:
 
 * Boss Notifier https://hub.sp-tarkov.com/files/file/1737-boss-notifier/
