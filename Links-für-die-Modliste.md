@@ -36,7 +36,7 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * Adrenaline effect: https://hub.sp-tarkov.com/files/file/2526-adrenaline-effect/?highlight=Adrenali
 
-* Continuous healing: https://hub.sp-tarkov.com/files/file/2546-continuous-healing/?highlight=conti
+* Continuous healing: https://hub.sp-tarkov.com/files/file/2546-continuous-healing/?highlight=conti (Ich überlege es zu entfernen)
 
 * the blacklist: https://hub.sp-tarkov.com/files/file/1012-the-blacklist-flea-market-enhancements/
 
@@ -68,7 +68,19 @@ Alle wichtigen Links für Modlist-SPT-Koop-MOD
 
 * WTT - Pack 'n' Strap: https://hub.sp-tarkov.com/files/file/1790-wtt-pack-n-strap/
 
-Optional:
+* Mod My Weight Limits: https://hub.sp-tarkov.com/files/file/2581-mod-my-weight-limits/
+
+* Skipper: https://hub.sp-tarkov.com/files/file/1861-skipper/?highlight=skipp (Für arena quests oder bei fehlern)
+
+* Ref - SPT Friendly Quests: https://hub.sp-tarkov.com/files/file/2108-ref-spt-friendly-quests/?highlight=ref
+
+* Backdoor Bandit (BB) (3.10 Port): https://hub.sp-tarkov.com/files/file/2575-backdoor-bandit-bb-3-10-port/
+
+* ALP - Algorithmic Level Progression: https://hub.sp-tarkov.com/files/file/1400-alp-algorithmic-level-progression/?highlight=algo
+
+* Slightly Boosted Meds 3.10 Port: https://hub.sp-tarkov.com/files/file/2594-slightly-boosted-meds-3-10-port/?highlight=boost
+
+* Remove BSG blocks: https://hub.sp-tarkov.com/files/file/2586-remove-bsg-blocks/ (ist ein wenig unfair aber how cares it's a fucking game)
 
 * Boss Notifier https://hub.sp-tarkov.com/files/file/1737-boss-notifier/
 
